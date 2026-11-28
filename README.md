@@ -25,7 +25,7 @@ Chaotic Minds Gaming is a division of Chaotic Minds Collective. The website is t
 | `/account` | Player profile, entitlements and linked game accounts |
 | `/account/login` | Player sign-in |
 | `/account/register` | Player registration |
-| `/store` | Product catalogue; checkout remains disabled until payment integration is approved |
+| `/store` | Product catalogue; test-mode checkout appears only when Core reports it configured, and live payments are never accepted |
 | `/servers` | Public production server status and connection details |
 | `/mods` | Plugin/mod catalogue; installation is not performed by the website |
 
